@@ -1,0 +1,6 @@
+@Zentrium.HospitalManagementSystem.Api_HostAddress = http://localhost:5198
+
+GET {{Zentrium.HospitalManagementSystem.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

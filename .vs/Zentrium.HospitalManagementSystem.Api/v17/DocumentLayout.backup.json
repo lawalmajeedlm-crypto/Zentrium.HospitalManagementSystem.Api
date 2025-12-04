@@ -1,0 +1,480 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HP\\source\\repos\\Zentrium.HospitalManagementSystem.Api\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{145617D9-4C90-4B1C-805C-560F1979F7E0}|Zentrium.HospitalManagementSystem.Api\\Zentrium.HospitalManagementSystem.Api.csproj|c:\\users\\hp\\source\\repos\\zentrium.hospitalmanagementsystem.api\\zentrium.hospitalmanagementsystem.api\\repositories\\appointmentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{145617D9-4C90-4B1C-805C-560F1979F7E0}|Zentrium.HospitalManagementSystem.Api\\Zentrium.HospitalManagementSystem.Api.csproj|solutionrelative:zentrium.hospitalmanagementsystem.api\\repositories\\appointmentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{145617D9-4C90-4B1C-805C-560F1979F7E0}|Zentrium.HospitalManagementSystem.Api\\Zentrium.HospitalManagementSystem.Api.csproj|c:\\users\\hp\\source\\repos\\zentrium.hospitalmanagementsystem.api\\zentrium.hospitalmanagementsystem.api\\repositories\\interfaces\\iappointmentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{145617D9-4C90-4B1C-805C-560F1979F7E0}|Zentrium.HospitalManagementSystem.Api\\Zentrium.HospitalManagementSystem.Api.csproj|solutionrelative:zentrium.hospitalmanagementsystem.api\\repositories\\interfaces\\iappointmentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{145617D9-4C90-4B1C-805C-560F1979F7E0}|Zentrium.HospitalManagementSystem.Api\\Zentrium.HospitalManagementSystem.Api.csproj|c:\\users\\hp\\source\\repos\\zentrium.hospitalmanagementsystem.api\\zentrium.hospitalmanagementsystem.api\\repositories\\interfaces\\idescriptionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{145617D9-4C90-4B1C-805C-560F1979F7E0}|Zentrium.HospitalManagementSystem.Api\\Zentrium.HospitalManagementSystem.Api.csproj|solutionrelative:zentrium.hospitalmanagementsystem.api\\repositories\\interfaces\\idescriptionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{145617D9-4C90-4B1C-805C-560F1979F7E0}|Zentrium.HospitalManagementSystem.Api\\Zentrium.HospitalManagementSystem.Api.csproj|c:\\users\\hp\\source\\repos\\zentrium.hospitalmanagementsystem.api\\zentrium.hospitalmanagementsystem.api\\repositories\\interfaces\\ipaymentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{145617D9-4C90-4B1C-805C-560F1979F7E0}|Zentrium.HospitalManagementSystem.Api\\Zentrium.HospitalManagementSystem.Api.csproj|solutionrelative:zentrium.hospitalmanagementsystem.api\\repositories\\interfaces\\ipaymentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{145617D9-4C90-4B1C-805C-560F1979F7E0}|Zentrium.HospitalManagementSystem.Api\\Zentrium.HospitalManagementSystem.Api.csproj|c:\\users\\hp\\source\\repos\\zentrium.hospitalmanagementsystem.api\\zentrium.hospitalmanagementsystem.api\\repositories\\interfaces\\ihmorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{145617D9-4C90-4B1C-805C-560F1979F7E0}|Zentrium.HospitalManagementSystem.Api\\Zentrium.HospitalManagementSystem.Api.csproj|solutionrelative:zentrium.hospitalmanagementsystem.api\\repositories\\interfaces\\ihmorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{145617D9-4C90-4B1C-805C-560F1979F7E0}|Zentrium.HospitalManagementSystem.Api\\Zentrium.HospitalManagementSystem.Api.csproj|c:\\users\\hp\\source\\repos\\zentrium.hospitalmanagementsystem.api\\zentrium.hospitalmanagementsystem.api\\repositories\\interfaces\\ihospitalrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{145617D9-4C90-4B1C-805C-560F1979F7E0}|Zentrium.HospitalManagementSystem.Api\\Zentrium.HospitalManagementSystem.Api.csproj|solutionrelative:zentrium.hospitalmanagementsystem.api\\repositories\\interfaces\\ihospitalrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{145617D9-4C90-4B1C-805C-560F1979F7E0}|Zentrium.HospitalManagementSystem.Api\\Zentrium.HospitalManagementSystem.Api.csproj|c:\\users\\hp\\source\\repos\\zentrium.hospitalmanagementsystem.api\\zentrium.hospitalmanagementsystem.api\\repositories\\interfaces\\idepartmentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{145617D9-4C90-4B1C-805C-560F1979F7E0}|Zentrium.HospitalManagementSystem.Api\\Zentrium.HospitalManagementSystem.Api.csproj|solutionrelative:zentrium.hospitalmanagementsystem.api\\repositories\\interfaces\\idepartmentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{145617D9-4C90-4B1C-805C-560F1979F7E0}|Zentrium.HospitalManagementSystem.Api\\Zentrium.HospitalManagementSystem.Api.csproj|c:\\users\\hp\\source\\repos\\zentrium.hospitalmanagementsystem.api\\zentrium.hospitalmanagementsystem.api\\repositories\\interfaces\\idiagnosisrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{145617D9-4C90-4B1C-805C-560F1979F7E0}|Zentrium.HospitalManagementSystem.Api\\Zentrium.HospitalManagementSystem.Api.csproj|solutionrelative:zentrium.hospitalmanagementsystem.api\\repositories\\interfaces\\idiagnosisrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{145617D9-4C90-4B1C-805C-560F1979F7E0}|Zentrium.HospitalManagementSystem.Api\\Zentrium.HospitalManagementSystem.Api.csproj|c:\\users\\hp\\source\\repos\\zentrium.hospitalmanagementsystem.api\\zentrium.hospitalmanagementsystem.api\\repositories\\interfaces\\imedicalrecordrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{145617D9-4C90-4B1C-805C-560F1979F7E0}|Zentrium.HospitalManagementSystem.Api\\Zentrium.HospitalManagementSystem.Api.csproj|solutionrelative:zentrium.hospitalmanagementsystem.api\\repositories\\interfaces\\imedicalrecordrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{145617D9-4C90-4B1C-805C-560F1979F7E0}|Zentrium.HospitalManagementSystem.Api\\Zentrium.HospitalManagementSystem.Api.csproj|c:\\users\\hp\\source\\repos\\zentrium.hospitalmanagementsystem.api\\zentrium.hospitalmanagementsystem.api\\repositories\\interfaces\\ivitalrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{145617D9-4C90-4B1C-805C-560F1979F7E0}|Zentrium.HospitalManagementSystem.Api\\Zentrium.HospitalManagementSystem.Api.csproj|solutionrelative:zentrium.hospitalmanagementsystem.api\\repositories\\interfaces\\ivitalrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{145617D9-4C90-4B1C-805C-560F1979F7E0}|Zentrium.HospitalManagementSystem.Api\\Zentrium.HospitalManagementSystem.Api.csproj|c:\\users\\hp\\source\\repos\\zentrium.hospitalmanagementsystem.api\\zentrium.hospitalmanagementsystem.api\\repositories\\interfaces\\ivisitrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{145617D9-4C90-4B1C-805C-560F1979F7E0}|Zentrium.HospitalManagementSystem.Api\\Zentrium.HospitalManagementSystem.Api.csproj|solutionrelative:zentrium.hospitalmanagementsystem.api\\repositories\\interfaces\\ivisitrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{145617D9-4C90-4B1C-805C-560F1979F7E0}|Zentrium.HospitalManagementSystem.Api\\Zentrium.HospitalManagementSystem.Api.csproj|c:\\users\\hp\\source\\repos\\zentrium.hospitalmanagementsystem.api\\zentrium.hospitalmanagementsystem.api\\repositories\\interfaces\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{145617D9-4C90-4B1C-805C-560F1979F7E0}|Zentrium.HospitalManagementSystem.Api\\Zentrium.HospitalManagementSystem.Api.csproj|solutionrelative:zentrium.hospitalmanagementsystem.api\\repositories\\interfaces\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{145617D9-4C90-4B1C-805C-560F1979F7E0}|Zentrium.HospitalManagementSystem.Api\\Zentrium.HospitalManagementSystem.Api.csproj|c:\\users\\hp\\source\\repos\\zentrium.hospitalmanagementsystem.api\\zentrium.hospitalmanagementsystem.api\\repositories\\interfaces\\istaffrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{145617D9-4C90-4B1C-805C-560F1979F7E0}|Zentrium.HospitalManagementSystem.Api\\Zentrium.HospitalManagementSystem.Api.csproj|solutionrelative:zentrium.hospitalmanagementsystem.api\\repositories\\interfaces\\istaffrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{145617D9-4C90-4B1C-805C-560F1979F7E0}|Zentrium.HospitalManagementSystem.Api\\Zentrium.HospitalManagementSystem.Api.csproj|c:\\users\\hp\\source\\repos\\zentrium.hospitalmanagementsystem.api\\zentrium.hospitalmanagementsystem.api\\repositories\\interfaces\\ireceptionistrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{145617D9-4C90-4B1C-805C-560F1979F7E0}|Zentrium.HospitalManagementSystem.Api\\Zentrium.HospitalManagementSystem.Api.csproj|solutionrelative:zentrium.hospitalmanagementsystem.api\\repositories\\interfaces\\ireceptionistrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{145617D9-4C90-4B1C-805C-560F1979F7E0}|Zentrium.HospitalManagementSystem.Api\\Zentrium.HospitalManagementSystem.Api.csproj|c:\\users\\hp\\source\\repos\\zentrium.hospitalmanagementsystem.api\\zentrium.hospitalmanagementsystem.api\\repositories\\interfaces\\inurserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{145617D9-4C90-4B1C-805C-560F1979F7E0}|Zentrium.HospitalManagementSystem.Api\\Zentrium.HospitalManagementSystem.Api.csproj|solutionrelative:zentrium.hospitalmanagementsystem.api\\repositories\\interfaces\\inurserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{145617D9-4C90-4B1C-805C-560F1979F7E0}|Zentrium.HospitalManagementSystem.Api\\Zentrium.HospitalManagementSystem.Api.csproj|c:\\users\\hp\\source\\repos\\zentrium.hospitalmanagementsystem.api\\zentrium.hospitalmanagementsystem.api\\repositories\\interfaces\\iwardrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{145617D9-4C90-4B1C-805C-560F1979F7E0}|Zentrium.HospitalManagementSystem.Api\\Zentrium.HospitalManagementSystem.Api.csproj|solutionrelative:zentrium.hospitalmanagementsystem.api\\repositories\\interfaces\\iwardrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{145617D9-4C90-4B1C-805C-560F1979F7E0}|Zentrium.HospitalManagementSystem.Api\\Zentrium.HospitalManagementSystem.Api.csproj|c:\\users\\hp\\source\\repos\\zentrium.hospitalmanagementsystem.api\\zentrium.hospitalmanagementsystem.api\\repositories\\interfaces\\iinventoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{145617D9-4C90-4B1C-805C-560F1979F7E0}|Zentrium.HospitalManagementSystem.Api\\Zentrium.HospitalManagementSystem.Api.csproj|solutionrelative:zentrium.hospitalmanagementsystem.api\\repositories\\interfaces\\iinventoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{145617D9-4C90-4B1C-805C-560F1979F7E0}|Zentrium.HospitalManagementSystem.Api\\Zentrium.HospitalManagementSystem.Api.csproj|c:\\users\\hp\\source\\repos\\zentrium.hospitalmanagementsystem.api\\zentrium.hospitalmanagementsystem.api\\repositories\\interfaces\\ilabrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{145617D9-4C90-4B1C-805C-560F1979F7E0}|Zentrium.HospitalManagementSystem.Api\\Zentrium.HospitalManagementSystem.Api.csproj|solutionrelative:zentrium.hospitalmanagementsystem.api\\repositories\\interfaces\\ilabrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{145617D9-4C90-4B1C-805C-560F1979F7E0}|Zentrium.HospitalManagementSystem.Api\\Zentrium.HospitalManagementSystem.Api.csproj|c:\\users\\hp\\source\\repos\\zentrium.hospitalmanagementsystem.api\\zentrium.hospitalmanagementsystem.api\\repositories\\interfaces\\ipharmacyrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{145617D9-4C90-4B1C-805C-560F1979F7E0}|Zentrium.HospitalManagementSystem.Api\\Zentrium.HospitalManagementSystem.Api.csproj|solutionrelative:zentrium.hospitalmanagementsystem.api\\repositories\\interfaces\\ipharmacyrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{145617D9-4C90-4B1C-805C-560F1979F7E0}|Zentrium.HospitalManagementSystem.Api\\Zentrium.HospitalManagementSystem.Api.csproj|c:\\users\\hp\\source\\repos\\zentrium.hospitalmanagementsystem.api\\zentrium.hospitalmanagementsystem.api\\repositories\\interfaces\\ibillingrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{145617D9-4C90-4B1C-805C-560F1979F7E0}|Zentrium.HospitalManagementSystem.Api\\Zentrium.HospitalManagementSystem.Api.csproj|solutionrelative:zentrium.hospitalmanagementsystem.api\\repositories\\interfaces\\ibillingrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{145617D9-4C90-4B1C-805C-560F1979F7E0}|Zentrium.HospitalManagementSystem.Api\\Zentrium.HospitalManagementSystem.Api.csproj|c:\\users\\hp\\source\\repos\\zentrium.hospitalmanagementsystem.api\\zentrium.hospitalmanagementsystem.api\\repositories\\interfaces\\idoctorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{145617D9-4C90-4B1C-805C-560F1979F7E0}|Zentrium.HospitalManagementSystem.Api\\Zentrium.HospitalManagementSystem.Api.csproj|solutionrelative:zentrium.hospitalmanagementsystem.api\\repositories\\interfaces\\idoctorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{145617D9-4C90-4B1C-805C-560F1979F7E0}|Zentrium.HospitalManagementSystem.Api\\Zentrium.HospitalManagementSystem.Api.csproj|c:\\users\\hp\\source\\repos\\zentrium.hospitalmanagementsystem.api\\zentrium.hospitalmanagementsystem.api\\repositories\\interfaces\\ipatientrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{145617D9-4C90-4B1C-805C-560F1979F7E0}|Zentrium.HospitalManagementSystem.Api\\Zentrium.HospitalManagementSystem.Api.csproj|solutionrelative:zentrium.hospitalmanagementsystem.api\\repositories\\interfaces\\ipatientrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{145617D9-4C90-4B1C-805C-560F1979F7E0}|Zentrium.HospitalManagementSystem.Api\\Zentrium.HospitalManagementSystem.Api.csproj|c:\\users\\hp\\source\\repos\\zentrium.hospitalmanagementsystem.api\\zentrium.hospitalmanagementsystem.api\\repositories\\interfaces\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{145617D9-4C90-4B1C-805C-560F1979F7E0}|Zentrium.HospitalManagementSystem.Api\\Zentrium.HospitalManagementSystem.Api.csproj|solutionrelative:zentrium.hospitalmanagementsystem.api\\repositories\\interfaces\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{145617D9-4C90-4B1C-805C-560F1979F7E0}|Zentrium.HospitalManagementSystem.Api\\Zentrium.HospitalManagementSystem.Api.csproj|c:\\users\\hp\\source\\repos\\zentrium.hospitalmanagementsystem.api\\zentrium.hospitalmanagementsystem.api\\repositories\\interfaces\\igenericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{145617D9-4C90-4B1C-805C-560F1979F7E0}|Zentrium.HospitalManagementSystem.Api\\Zentrium.HospitalManagementSystem.Api.csproj|solutionrelative:zentrium.hospitalmanagementsystem.api\\repositories\\interfaces\\igenericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AppointmentRepository.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\Zentrium.HospitalManagementSystem.Api\\Zentrium.HospitalManagementSystem.Api\\Repositories\\AppointmentRepository.cs",
+              "RelativeDocumentMoniker": "Zentrium.HospitalManagementSystem.Api\\Repositories\\AppointmentRepository.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\Zentrium.HospitalManagementSystem.Api\\Zentrium.HospitalManagementSystem.Api\\Repositories\\AppointmentRepository.cs",
+              "RelativeToolTip": "Zentrium.HospitalManagementSystem.Api\\Repositories\\AppointmentRepository.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAUwAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T22:56:53.08Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IDescriptionRepository.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\Zentrium.HospitalManagementSystem.Api\\Zentrium.HospitalManagementSystem.Api\\Repositories\\Interfaces\\IDescriptionRepository.cs",
+              "RelativeDocumentMoniker": "Zentrium.HospitalManagementSystem.Api\\Repositories\\Interfaces\\IDescriptionRepository.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\Zentrium.HospitalManagementSystem.Api\\Zentrium.HospitalManagementSystem.Api\\Repositories\\Interfaces\\IDescriptionRepository.cs",
+              "RelativeToolTip": "Zentrium.HospitalManagementSystem.Api\\Repositories\\Interfaces\\IDescriptionRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T22:47:31.297Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IPaymentRepository.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\Zentrium.HospitalManagementSystem.Api\\Zentrium.HospitalManagementSystem.Api\\Repositories\\Interfaces\\IPaymentRepository.cs",
+              "RelativeDocumentMoniker": "Zentrium.HospitalManagementSystem.Api\\Repositories\\Interfaces\\IPaymentRepository.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\Zentrium.HospitalManagementSystem.Api\\Zentrium.HospitalManagementSystem.Api\\Repositories\\Interfaces\\IPaymentRepository.cs",
+              "RelativeToolTip": "Zentrium.HospitalManagementSystem.Api\\Repositories\\Interfaces\\IPaymentRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T22:46:25.381Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IHMORepository.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\Zentrium.HospitalManagementSystem.Api\\Zentrium.HospitalManagementSystem.Api\\Repositories\\Interfaces\\IHMORepository.cs",
+              "RelativeDocumentMoniker": "Zentrium.HospitalManagementSystem.Api\\Repositories\\Interfaces\\IHMORepository.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\Zentrium.HospitalManagementSystem.Api\\Zentrium.HospitalManagementSystem.Api\\Repositories\\Interfaces\\IHMORepository.cs",
+              "RelativeToolTip": "Zentrium.HospitalManagementSystem.Api\\Repositories\\Interfaces\\IHMORepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T22:45:23.789Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IHospitalRepository.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\Zentrium.HospitalManagementSystem.Api\\Zentrium.HospitalManagementSystem.Api\\Repositories\\Interfaces\\IHospitalRepository.cs",
+              "RelativeDocumentMoniker": "Zentrium.HospitalManagementSystem.Api\\Repositories\\Interfaces\\IHospitalRepository.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\Zentrium.HospitalManagementSystem.Api\\Zentrium.HospitalManagementSystem.Api\\Repositories\\Interfaces\\IHospitalRepository.cs",
+              "RelativeToolTip": "Zentrium.HospitalManagementSystem.Api\\Repositories\\Interfaces\\IHospitalRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T22:44:36.11Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IDepartmentRepository.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\Zentrium.HospitalManagementSystem.Api\\Zentrium.HospitalManagementSystem.Api\\Repositories\\Interfaces\\IDepartmentRepository.cs",
+              "RelativeDocumentMoniker": "Zentrium.HospitalManagementSystem.Api\\Repositories\\Interfaces\\IDepartmentRepository.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\Zentrium.HospitalManagementSystem.Api\\Zentrium.HospitalManagementSystem.Api\\Repositories\\Interfaces\\IDepartmentRepository.cs",
+              "RelativeToolTip": "Zentrium.HospitalManagementSystem.Api\\Repositories\\Interfaces\\IDepartmentRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T22:43:33.061Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IDiagnosisRepository.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\Zentrium.HospitalManagementSystem.Api\\Zentrium.HospitalManagementSystem.Api\\Repositories\\Interfaces\\IDiagnosisRepository.cs",
+              "RelativeDocumentMoniker": "Zentrium.HospitalManagementSystem.Api\\Repositories\\Interfaces\\IDiagnosisRepository.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\Zentrium.HospitalManagementSystem.Api\\Zentrium.HospitalManagementSystem.Api\\Repositories\\Interfaces\\IDiagnosisRepository.cs",
+              "RelativeToolTip": "Zentrium.HospitalManagementSystem.Api\\Repositories\\Interfaces\\IDiagnosisRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T22:42:34.591Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IMedicalRecordRepository.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\Zentrium.HospitalManagementSystem.Api\\Zentrium.HospitalManagementSystem.Api\\Repositories\\Interfaces\\IMedicalRecordRepository.cs",
+              "RelativeDocumentMoniker": "Zentrium.HospitalManagementSystem.Api\\Repositories\\Interfaces\\IMedicalRecordRepository.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\Zentrium.HospitalManagementSystem.Api\\Zentrium.HospitalManagementSystem.Api\\Repositories\\Interfaces\\IMedicalRecordRepository.cs",
+              "RelativeToolTip": "Zentrium.HospitalManagementSystem.Api\\Repositories\\Interfaces\\IMedicalRecordRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T22:41:31.747Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IVitalRepository.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\Zentrium.HospitalManagementSystem.Api\\Zentrium.HospitalManagementSystem.Api\\Repositories\\Interfaces\\IVitalRepository.cs",
+              "RelativeDocumentMoniker": "Zentrium.HospitalManagementSystem.Api\\Repositories\\Interfaces\\IVitalRepository.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\Zentrium.HospitalManagementSystem.Api\\Zentrium.HospitalManagementSystem.Api\\Repositories\\Interfaces\\IVitalRepository.cs",
+              "RelativeToolTip": "Zentrium.HospitalManagementSystem.Api\\Repositories\\Interfaces\\IVitalRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T22:40:38.536Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IVisitRepository.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\Zentrium.HospitalManagementSystem.Api\\Zentrium.HospitalManagementSystem.Api\\Repositories\\Interfaces\\IVisitRepository.cs",
+              "RelativeDocumentMoniker": "Zentrium.HospitalManagementSystem.Api\\Repositories\\Interfaces\\IVisitRepository.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\Zentrium.HospitalManagementSystem.Api\\Zentrium.HospitalManagementSystem.Api\\Repositories\\Interfaces\\IVisitRepository.cs",
+              "RelativeToolTip": "Zentrium.HospitalManagementSystem.Api\\Repositories\\Interfaces\\IVisitRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T22:39:01.982Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IUserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\Zentrium.HospitalManagementSystem.Api\\Zentrium.HospitalManagementSystem.Api\\Repositories\\Interfaces\\IUserRepository.cs",
+              "RelativeDocumentMoniker": "Zentrium.HospitalManagementSystem.Api\\Repositories\\Interfaces\\IUserRepository.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\Zentrium.HospitalManagementSystem.Api\\Zentrium.HospitalManagementSystem.Api\\Repositories\\Interfaces\\IUserRepository.cs",
+              "RelativeToolTip": "Zentrium.HospitalManagementSystem.Api\\Repositories\\Interfaces\\IUserRepository.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAUwBEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T22:36:58.372Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IStaffRepository.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\Zentrium.HospitalManagementSystem.Api\\Zentrium.HospitalManagementSystem.Api\\Repositories\\Interfaces\\IStaffRepository.cs",
+              "RelativeDocumentMoniker": "Zentrium.HospitalManagementSystem.Api\\Repositories\\Interfaces\\IStaffRepository.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\Zentrium.HospitalManagementSystem.Api\\Zentrium.HospitalManagementSystem.Api\\Repositories\\Interfaces\\IStaffRepository.cs",
+              "RelativeToolTip": "Zentrium.HospitalManagementSystem.Api\\Repositories\\Interfaces\\IStaffRepository.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAUwAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T22:35:40.487Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "IReceptionistRepository.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\Zentrium.HospitalManagementSystem.Api\\Zentrium.HospitalManagementSystem.Api\\Repositories\\Interfaces\\IReceptionistRepository.cs",
+              "RelativeDocumentMoniker": "Zentrium.HospitalManagementSystem.Api\\Repositories\\Interfaces\\IReceptionistRepository.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\Zentrium.HospitalManagementSystem.Api\\Zentrium.HospitalManagementSystem.Api\\Repositories\\Interfaces\\IReceptionistRepository.cs",
+              "RelativeToolTip": "Zentrium.HospitalManagementSystem.Api\\Repositories\\Interfaces\\IReceptionistRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T22:34:42.458Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "INurseRepository.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\Zentrium.HospitalManagementSystem.Api\\Zentrium.HospitalManagementSystem.Api\\Repositories\\Interfaces\\INurseRepository.cs",
+              "RelativeDocumentMoniker": "Zentrium.HospitalManagementSystem.Api\\Repositories\\Interfaces\\INurseRepository.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\Zentrium.HospitalManagementSystem.Api\\Zentrium.HospitalManagementSystem.Api\\Repositories\\Interfaces\\INurseRepository.cs",
+              "RelativeToolTip": "Zentrium.HospitalManagementSystem.Api\\Repositories\\Interfaces\\INurseRepository.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAAAgAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T22:33:14.446Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "IWardRepository.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\Zentrium.HospitalManagementSystem.Api\\Zentrium.HospitalManagementSystem.Api\\Repositories\\Interfaces\\IWardRepository.cs",
+              "RelativeDocumentMoniker": "Zentrium.HospitalManagementSystem.Api\\Repositories\\Interfaces\\IWardRepository.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\Zentrium.HospitalManagementSystem.Api\\Zentrium.HospitalManagementSystem.Api\\Repositories\\Interfaces\\IWardRepository.cs",
+              "RelativeToolTip": "Zentrium.HospitalManagementSystem.Api\\Repositories\\Interfaces\\IWardRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T22:32:04.122Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "IInventoryRepository.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\Zentrium.HospitalManagementSystem.Api\\Zentrium.HospitalManagementSystem.Api\\Repositories\\Interfaces\\IInventoryRepository.cs",
+              "RelativeDocumentMoniker": "Zentrium.HospitalManagementSystem.Api\\Repositories\\Interfaces\\IInventoryRepository.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\Zentrium.HospitalManagementSystem.Api\\Zentrium.HospitalManagementSystem.Api\\Repositories\\Interfaces\\IInventoryRepository.cs",
+              "RelativeToolTip": "Zentrium.HospitalManagementSystem.Api\\Repositories\\Interfaces\\IInventoryRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T22:30:48.665Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ILabRepository.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\Zentrium.HospitalManagementSystem.Api\\Zentrium.HospitalManagementSystem.Api\\Repositories\\Interfaces\\ILabRepository.cs",
+              "RelativeDocumentMoniker": "Zentrium.HospitalManagementSystem.Api\\Repositories\\Interfaces\\ILabRepository.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\Zentrium.HospitalManagementSystem.Api\\Zentrium.HospitalManagementSystem.Api\\Repositories\\Interfaces\\ILabRepository.cs",
+              "RelativeToolTip": "Zentrium.HospitalManagementSystem.Api\\Repositories\\Interfaces\\ILabRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T22:29:48.169Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "IPharmacyRepository.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\Zentrium.HospitalManagementSystem.Api\\Zentrium.HospitalManagementSystem.Api\\Repositories\\Interfaces\\IPharmacyRepository.cs",
+              "RelativeDocumentMoniker": "Zentrium.HospitalManagementSystem.Api\\Repositories\\Interfaces\\IPharmacyRepository.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\Zentrium.HospitalManagementSystem.Api\\Zentrium.HospitalManagementSystem.Api\\Repositories\\Interfaces\\IPharmacyRepository.cs",
+              "RelativeToolTip": "Zentrium.HospitalManagementSystem.Api\\Repositories\\Interfaces\\IPharmacyRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T22:28:44.986Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "IBillingRepository.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\Zentrium.HospitalManagementSystem.Api\\Zentrium.HospitalManagementSystem.Api\\Repositories\\Interfaces\\IBillingRepository.cs",
+              "RelativeDocumentMoniker": "Zentrium.HospitalManagementSystem.Api\\Repositories\\Interfaces\\IBillingRepository.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\Zentrium.HospitalManagementSystem.Api\\Zentrium.HospitalManagementSystem.Api\\Repositories\\Interfaces\\IBillingRepository.cs",
+              "RelativeToolTip": "Zentrium.HospitalManagementSystem.Api\\Repositories\\Interfaces\\IBillingRepository.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA7wBEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T22:27:47.19Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IAppointmentRepository.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\Zentrium.HospitalManagementSystem.Api\\Zentrium.HospitalManagementSystem.Api\\Repositories\\Interfaces\\IAppointmentRepository.cs",
+              "RelativeDocumentMoniker": "Zentrium.HospitalManagementSystem.Api\\Repositories\\Interfaces\\IAppointmentRepository.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\Zentrium.HospitalManagementSystem.Api\\Zentrium.HospitalManagementSystem.Api\\Repositories\\Interfaces\\IAppointmentRepository.cs",
+              "RelativeToolTip": "Zentrium.HospitalManagementSystem.Api\\Repositories\\Interfaces\\IAppointmentRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T22:26:31.435Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "IDoctorRepository.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\Zentrium.HospitalManagementSystem.Api\\Zentrium.HospitalManagementSystem.Api\\Repositories\\Interfaces\\IDoctorRepository.cs",
+              "RelativeDocumentMoniker": "Zentrium.HospitalManagementSystem.Api\\Repositories\\Interfaces\\IDoctorRepository.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\Zentrium.HospitalManagementSystem.Api\\Zentrium.HospitalManagementSystem.Api\\Repositories\\Interfaces\\IDoctorRepository.cs",
+              "RelativeToolTip": "Zentrium.HospitalManagementSystem.Api\\Repositories\\Interfaces\\IDoctorRepository.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAcwBEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T22:25:35.84Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "IPatientRepository.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\Zentrium.HospitalManagementSystem.Api\\Zentrium.HospitalManagementSystem.Api\\Repositories\\Interfaces\\IPatientRepository.cs",
+              "RelativeDocumentMoniker": "Zentrium.HospitalManagementSystem.Api\\Repositories\\Interfaces\\IPatientRepository.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\Zentrium.HospitalManagementSystem.Api\\Zentrium.HospitalManagementSystem.Api\\Repositories\\Interfaces\\IPatientRepository.cs",
+              "RelativeToolTip": "Zentrium.HospitalManagementSystem.Api\\Repositories\\Interfaces\\IPatientRepository.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAcwBAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T22:24:26.852Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "IUnitOfWork.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\Zentrium.HospitalManagementSystem.Api\\Zentrium.HospitalManagementSystem.Api\\Repositories\\Interfaces\\IUnitOfWork.cs",
+              "RelativeDocumentMoniker": "Zentrium.HospitalManagementSystem.Api\\Repositories\\Interfaces\\IUnitOfWork.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\Zentrium.HospitalManagementSystem.Api\\Zentrium.HospitalManagementSystem.Api\\Repositories\\Interfaces\\IUnitOfWork.cs",
+              "RelativeToolTip": "Zentrium.HospitalManagementSystem.Api\\Repositories\\Interfaces\\IUnitOfWork.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAmwB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T22:23:17.301Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "IGenericRepository.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\Zentrium.HospitalManagementSystem.Api\\Zentrium.HospitalManagementSystem.Api\\Repositories\\Interfaces\\IGenericRepository.cs",
+              "RelativeDocumentMoniker": "Zentrium.HospitalManagementSystem.Api\\Repositories\\Interfaces\\IGenericRepository.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\Zentrium.HospitalManagementSystem.Api\\Zentrium.HospitalManagementSystem.Api\\Repositories\\Interfaces\\IGenericRepository.cs",
+              "RelativeToolTip": "Zentrium.HospitalManagementSystem.Api\\Repositories\\Interfaces\\IGenericRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T22:20:37.678Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e506b91c-c606-466a-90a9-123d1d1e12b3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0174dea2-fdbe-4ef1-8f99-c0beae78880f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
